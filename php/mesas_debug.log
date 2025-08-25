@@ -1,0 +1,237 @@
+{
+    "timestamp": "2025-06-08 05:00:58",
+    "GET_params": {
+        "restaurante": "Calipollo",
+        "fecha": "2025-06-09",
+        "hora": "12:00",
+        "personas": "2"
+    },
+    "REQUEST_URI": "\/reserva_facil\/php\/obtener_mesas_disponibles.php?restaurante=Calipollo&fecha=2025-06-09&hora=12:00&personas=2"
+}
+------------------------------
+Parámetros procesados: {"restaurante":"Calipollo","fecha":"2025-06-09","hora":"12:00","personas":"2"}
+{
+    "timestamp": "2025-06-08 05:12:11",
+    "GET_params": {
+        "restaurante": "Calipollo",
+        "fecha": "2025-01-25",
+        "hora": "20:00",
+        "personas": "2"
+    },
+    "REQUEST_URI": "\/reserva_facil\/php\/obtener_mesas_disponibles.php?restaurante=Calipollo&fecha=2025-01-25&hora=20:00&personas=2"
+}
+------------------------------
+Parámetros procesados: {"restaurante":"Calipollo","fecha":"2025-01-25","hora":"20:00","personas":"2"}
+Restaurante encontrado: ID=32, Nombre=Calipollo
+{
+    "timestamp": "2025-06-08 05:12:12",
+    "GET_params": {
+        "restaurante": "Calipollo",
+        "fecha": "2025-01-25",
+        "hora": "20:00",
+        "personas": "2"
+    },
+    "REQUEST_URI": "\/reserva_facil\/php\/obtener_mesas_disponibles.php?restaurante=Calipollo&fecha=2025-01-25&hora=20:00&personas=2"
+}
+------------------------------
+Parámetros procesados: {"restaurante":"Calipollo","fecha":"2025-01-25","hora":"20:00","personas":"2"}
+Restaurante encontrado: ID=32, Nombre=Calipollo
+{
+    "timestamp": "2025-06-08 05:12:13",
+    "GET_params": {
+        "restaurante": "Calipollo",
+        "fecha": "2025-01-25",
+        "hora": "20:00",
+        "personas": "2"
+    },
+    "REQUEST_URI": "\/reserva_facil\/php\/obtener_mesas_disponibles.php?restaurante=Calipollo&fecha=2025-01-25&hora=20:00&personas=2"
+}
+------------------------------
+Parámetros procesados: {"restaurante":"Calipollo","fecha":"2025-01-25","hora":"20:00","personas":"2"}
+Restaurante encontrado: ID=32, Nombre=Calipollo
+{
+    "timestamp": "2025-06-08 05:12:13",
+    "GET_params": {
+        "restaurante": "Calipollo",
+        "fecha": "2025-01-25",
+        "hora": "20:00",
+        "personas": "2"
+    },
+    "REQUEST_URI": "\/reserva_facil\/php\/obtener_mesas_disponibles.php?restaurante=Calipollo&fecha=2025-01-25&hora=20:00&personas=2"
+}
+------------------------------
+Parámetros procesados: {"restaurante":"Calipollo","fecha":"2025-01-25","hora":"20:00","personas":"2"}
+Restaurante encontrado: ID=32, Nombre=Calipollo
+{
+    "timestamp": "2025-06-08 05:12:13",
+    "GET_params": {
+        "restaurante": "Calipollo",
+        "fecha": "2025-01-25",
+        "hora": "20:00",
+        "personas": "2"
+    },
+    "REQUEST_URI": "\/reserva_facil\/php\/obtener_mesas_disponibles.php?restaurante=Calipollo&fecha=2025-01-25&hora=20:00&personas=2"
+}
+------------------------------
+Parámetros procesados: {"restaurante":"Calipollo","fecha":"2025-01-25","hora":"20:00","personas":"2"}
+Restaurante encontrado: ID=32, Nombre=Calipollo
+{
+    "timestamp": "2025-06-08 05:16:06",
+    "GET_params": {
+        "restaurante": "Calipollo",
+        "fecha": "2025-06-09",
+        "hora": "20:00",
+        "personas": "2"
+    },
+    "REQUEST_URI": "\/reserva_facil\/php\/obtener_mesas_disponibles.php?restaurante=Calipollo&fecha=2025-06-09&hora=20:00&personas=2"
+}
+------------------------------
+Parámetros procesados: {"restaurante":"Calipollo","fecha":"2025-06-09","hora":"20:00","personas":"2"}
+Restaurante encontrado: ID=32, Nombre=Calipollo
+Mesas con capacidad >= 2: 1
+Mesas ocupadas: []
+Mesas disponibles: 1
+{
+    "timestamp": "2025-06-08 07:28:12",
+    "GET_params": {
+        "restaurante": "Calipollo",
+        "fecha": "2025-06-09",
+        "hora": "20:00",
+        "personas": "2"
+    },
+    "REQUEST_URI": "\/reserva_facil\/php\/obtener_mesas_disponibles.php?restaurante=Calipollo&fecha=2025-06-09&hora=20:00&personas=2"
+}
+------------------------------
+Parámetros procesados: {"restaurante":"Calipollo","fecha":"2025-06-09","hora":"20:00","personas":"2"}
+Restaurante encontrado: ID=32, Nombre=Calipollo
+Mesas con capacidad >= 2: 1
+Mesas ocupadas: []
+Mesas disponibles: 1
+{
+    "timestamp": "2025-06-08 07:28:13",
+    "GET_params": {
+        "restaurante": "Calipollo",
+        "fecha": "2025-06-09",
+        "hora": "20:00",
+        "personas": "2"
+    },
+    "REQUEST_URI": "\/reserva_facil\/php\/obtener_mesas_disponibles.php?restaurante=Calipollo&fecha=2025-06-09&hora=20:00&personas=2"
+}
+------------------------------
+Parámetros procesados: {"restaurante":"Calipollo","fecha":"2025-06-09","hora":"20:00","personas":"2"}
+Restaurante encontrado: ID=32, Nombre=Calipollo
+Mesas con capacidad >= 2: 1
+Mesas ocupadas: []
+Mesas disponibles: 1
+{
+    "timestamp": "2025-06-08 07:28:13",
+    "GET_params": {
+        "restaurante": "Calipollo",
+        "fecha": "2025-06-09",
+        "hora": "20:00",
+        "personas": "2"
+    },
+    "REQUEST_URI": "\/reserva_facil\/php\/obtener_mesas_disponibles.php?restaurante=Calipollo&fecha=2025-06-09&hora=20:00&personas=2"
+}
+------------------------------
+Parámetros procesados: {"restaurante":"Calipollo","fecha":"2025-06-09","hora":"20:00","personas":"2"}
+Restaurante encontrado: ID=32, Nombre=Calipollo
+Mesas con capacidad >= 2: 1
+Mesas ocupadas: []
+Mesas disponibles: 1
+{
+    "timestamp": "2025-06-08 07:28:14",
+    "GET_params": {
+        "restaurante": "Calipollo",
+        "fecha": "2025-06-09",
+        "hora": "20:00",
+        "personas": "2"
+    },
+    "REQUEST_URI": "\/reserva_facil\/php\/obtener_mesas_disponibles.php?restaurante=Calipollo&fecha=2025-06-09&hora=20:00&personas=2"
+}
+------------------------------
+Parámetros procesados: {"restaurante":"Calipollo","fecha":"2025-06-09","hora":"20:00","personas":"2"}
+Restaurante encontrado: ID=32, Nombre=Calipollo
+Mesas con capacidad >= 2: 1
+Mesas ocupadas: []
+Mesas disponibles: 1
+{
+    "timestamp": "2025-06-08 07:29:53",
+    "GET_params": {
+        "restaurante": "Calipollo",
+        "fecha": "2025-06-09",
+        "hora": "20:00",
+        "personas": "2"
+    },
+    "REQUEST_URI": "\/reserva_facil\/php\/obtener_mesas_disponibles.php?restaurante=Calipollo&fecha=2025-06-09&hora=20:00&personas=2"
+}
+------------------------------
+Parámetros procesados: {"restaurante":"Calipollo","fecha":"2025-06-09","hora":"20:00","personas":"2"}
+Restaurante encontrado: ID=32, Nombre=Calipollo
+Mesas con capacidad >= 2: 1
+Mesas ocupadas: []
+Mesas disponibles: 1
+{
+    "timestamp": "2025-06-08 07:29:54",
+    "GET_params": {
+        "restaurante": "Calipollo",
+        "fecha": "2025-06-09",
+        "hora": "20:00",
+        "personas": "2"
+    },
+    "REQUEST_URI": "\/reserva_facil\/php\/obtener_mesas_disponibles.php?restaurante=Calipollo&fecha=2025-06-09&hora=20:00&personas=2"
+}
+------------------------------
+Parámetros procesados: {"restaurante":"Calipollo","fecha":"2025-06-09","hora":"20:00","personas":"2"}
+Restaurante encontrado: ID=32, Nombre=Calipollo
+Mesas con capacidad >= 2: 1
+Mesas ocupadas: []
+Mesas disponibles: 1
+{
+    "timestamp": "2025-06-08 07:29:54",
+    "GET_params": {
+        "restaurante": "Calipollo",
+        "fecha": "2025-06-09",
+        "hora": "20:00",
+        "personas": "2"
+    },
+    "REQUEST_URI": "\/reserva_facil\/php\/obtener_mesas_disponibles.php?restaurante=Calipollo&fecha=2025-06-09&hora=20:00&personas=2"
+}
+------------------------------
+Parámetros procesados: {"restaurante":"Calipollo","fecha":"2025-06-09","hora":"20:00","personas":"2"}
+Restaurante encontrado: ID=32, Nombre=Calipollo
+Mesas con capacidad >= 2: 1
+Mesas ocupadas: []
+Mesas disponibles: 1
+{
+    "timestamp": "2025-06-08 07:29:54",
+    "GET_params": {
+        "restaurante": "Calipollo",
+        "fecha": "2025-06-09",
+        "hora": "20:00",
+        "personas": "2"
+    },
+    "REQUEST_URI": "\/reserva_facil\/php\/obtener_mesas_disponibles.php?restaurante=Calipollo&fecha=2025-06-09&hora=20:00&personas=2"
+}
+------------------------------
+Parámetros procesados: {"restaurante":"Calipollo","fecha":"2025-06-09","hora":"20:00","personas":"2"}
+Restaurante encontrado: ID=32, Nombre=Calipollo
+Mesas con capacidad >= 2: 1
+Mesas ocupadas: []
+Mesas disponibles: 1
+{
+    "timestamp": "2025-06-08 07:31:34",
+    "GET_params": {
+        "restaurante": "Calipollo",
+        "fecha": "2025-06-09",
+        "hora": "20:00",
+        "personas": "2"
+    },
+    "REQUEST_URI": "\/reserva_facil\/php\/obtener_mesas_disponibles.php?restaurante=Calipollo&fecha=2025-06-09&hora=20:00&personas=2"
+}
+------------------------------
+Parámetros procesados: {"restaurante":"Calipollo","fecha":"2025-06-09","hora":"20:00","personas":"2"}
+Restaurante encontrado: ID=32, Nombre=Calipollo
+Mesas con capacidad >= 2: 1
+Mesas ocupadas: []
+Mesas disponibles: 1
